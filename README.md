@@ -7,6 +7,8 @@
 
 Turn a source repository into a map a person can hold in their head.
 
+> Canonical repository: [onsager-ai/tolmap](https://github.com/onsager-ai/tolmap). This public repository is a personal fork mirror; use the canonical repository for the current project source.
+
 **Tolman + map.** Edward Tolman coined *cognitive map* in 1948, and in the same paper drew the distinction this tool exists to move people across.
 
 > A **strip map** is a single route. It works until the route is blocked. A **comprehensive map** supports detours, shortcuts, and knowing where one thing sits relative to another.
